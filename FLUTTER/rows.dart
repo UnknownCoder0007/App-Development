@@ -1,0 +1,78 @@
+// class _MyHomePageState extends State<MyHomePage> {
+//   @override
+//   Widget build(BuildContext context) {
+//     return Scaffold(
+//       appBar: AppBar(
+//         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
+//         title: Text("Flutter Basics"),
+//       ),
+//       body: Center(
+//         child: Container (
+//           color: Colors.redAccent,
+//           width: 300,
+//           height: 300,
+//           child: Row (
+//             mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+//             crossAxisAlignment: CrossAxisAlignment.center,
+//             children: [
+//               Text (
+//                 'A',
+//                 style: TextStyle (
+//                   fontSize: 25,
+//                   fontWeight: FontWeight.w600,
+//                   color: Colors.yellowAccent,
+//                   ),
+//               ),
+//               Text (
+//                 'B',
+//                 style: TextStyle (
+//                   fontSize: 25,
+//                   fontWeight: FontWeight.w600,
+//                   color: Colors.yellowAccent,
+//                   ),
+//               ),
+//               Text (
+//                 'C',
+//                 style: TextStyle (
+//                   fontSize: 25,
+//                   fontWeight: FontWeight.w600,
+//                   color: Colors.yellowAccent,
+//                   ),
+//               ),
+//               Text (
+//                 'D',
+//                 style: TextStyle (
+//                   fontSize: 25,
+//                   fontWeight: FontWeight.w600,
+//                   color: Colors.yellowAccent,
+//                   ),
+//               ),
+//               Text (
+//                 'E',
+//                 style: TextStyle (
+//                   fontSize: 25,
+//                   fontWeight: FontWeight.w600,
+//                   color: Colors.yellowAccent,
+//                   ),
+//               ),
+//               ElevatedButton (
+//                 style: ElevatedButton.styleFrom (
+//                   backgroundColor: Colors.blue,
+//                   foregroundColor: Colors.white,
+//                   elevation: 5,
+//                 ),
+//                 child: Text (
+//                   "Click",
+//                   style: TextStyle(color: Colors.yellowAccent),
+//                 ),
+//                 onPressed: () {
+//                   print ( "Button Pressed" );
+//                 },
+//               ),
+//             ]
+//           ),
+//         ),
+//       ),
+//     );
+//   }
+// }
